@@ -1,0 +1,7 @@
+# Eventflo (no-login). Deploy from Git or the Netlify CLI so the email function is included.
+[build]
+  publish = "."
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
